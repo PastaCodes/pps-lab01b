@@ -10,7 +10,7 @@ public class SilverBankAccountTest extends BankAccountTest {
 
     @BeforeEach
     void init(){
-        this.account = BankAccount.openAccount(Plan.SILVER_PLAN);
+        this.account = new BankAccount(Plan.SILVER_PLAN);
     }
 
     @Test
