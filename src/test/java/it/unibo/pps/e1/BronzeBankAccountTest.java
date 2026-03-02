@@ -10,7 +10,7 @@ public class BronzeBankAccountTest extends BankAccountTest {
 
     @BeforeEach
     void init(){
-        this.account = new BronzeBankAccount(new CoreBankAccount());
+        this.account = BankAccount.openAccount(Plan.BRONZE_PLAN);
     }
 
     @Test
